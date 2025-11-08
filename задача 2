@@ -1,0 +1,6 @@
+result = 64**115 + 8**305 - 512
+octal_result = oct(result)[2:]  
+count_7 = octal_result.count('7')
+print(f"Количество цифр '7' в восьмеричной записи: {count_7}")
+print(f"Длина восьмеричной записи: {len(octal_result)}")
+print(f"Последние 50 цифр восьмеричной записи: {octal_result[-50:]}")
